@@ -186,6 +186,9 @@ ninja.data = [{
           section: "News",},{id: "news-new-preprint-on-improving-latent-graph-generation-pdf",
           title: 'New preprint on improving latent graph generation [pdf]',
           description: "",
+          section: "News",},{id: "news-new-preprint-on-multi-domain-discrete-graph-generation-pdf",
+          title: 'New preprint on multi-domain discrete graph generation [pdf]',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
