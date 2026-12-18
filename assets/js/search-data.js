@@ -182,8 +182,8 @@ ninja.data = [{
           section: "News",},{id: "news-new-preprint-on-multi-domain-discrete-graph-generation-pdf",
           title: 'New preprint on multi-domain discrete graph generation [pdf]',
           description: "",
-          section: "News",},{id: "news-two-papers-on-graph-generation-are-accepted-by-iclr-27-one-two",
-          title: 'Two papers on graph generation are accepted by ICLR’27! (one, two)',
+          section: "News",},{id: "news-two-papers-on-graph-generation-one-two-are-accepted-by-iclr-27",
+          title: 'Two papers on graph generation (one, two) are accepted by ICLR’27!',
           description: "",
           section: "News",},{
         id: 'social-email',
